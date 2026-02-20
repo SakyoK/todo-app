@@ -1,0 +1,62 @@
+QMainWindow {
+    background-color: #f0f2f5;
+}
+
+#titleLabel {
+    font-size: 26px;
+    font-weight: bold;
+    color: #1a1a1a;
+    padding: 10px 0px;
+}
+
+QLineEdit, QComboBox, QSpinBox {
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    background-color: white;
+    font-size: 14px;
+}
+
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus {
+    border: 2px solid #007bff;
+}
+
+QPushButton {
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+QPushButton:hover {
+    background-color: #0069d9;
+}
+
+#deleteButton {
+    background-color: #dc3545;
+    margin-top: 10px;
+}
+
+#deleteButton:hover {
+    background-color: #c82333;
+}
+
+QListWidget {
+    border: none;
+    border-radius: 8px;
+    background-color: white;
+    font-size: 16px;
+    color: #333;
+}
+
+QListWidget::item {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+QListWidget::item:selected {
+    background-color: #e7f1ff;
+    color: #007bff;
+}
